@@ -1,14 +1,15 @@
-![K1 R2.4 tapeout candidate — 3D top-flat render (4K)](doc/images/k1-r23-top-flat-4k.png)
-*K1 R2.4-MA full-function production release — 3D top-flat render (4K). Owner-approved
-full-function build: all 101 functional devices placed (106 footprints incl. 5
-mounting holes), all 90 nets fully routed (0 unconnected), 0 new hard DRC errors
-(3 pre-existing J1 Type-C baseline waivers). Auth latch, dual-input power
-(12V priority / 5VSB standby) and gated 5V Type-C output are implemented and
-firmware-covered (145 host checks). Production board 8142683f (electrically
-identical to e744096b; connector 3D models re-aligned, guarded by the rcore
-model-alignment gate). Gerbers, drills, POS, BOM and IPC-356 in
-`fab/k1_r2_4_fab_20261124/`; differential-pair SI waivers and the 62-item
-warning ledger are disclosed in the package as-built notes.*
+![K1EP EC-9 fab-ready release — 3D top render](doc/images/k1ep-ec9-3d-top.png)
+*K1EP EC-9 fab-ready release (2026-12-03) — 3D top render. K1EP is the power-sequencing
+derivative of K1 for the IOCONVERT V2.0 master chain: AUTH_OK ∧ ORIN_OK triple-gate
+power-on (Orin EP ready → auth → host 24-pin main rail), fail-closed with the
+maintenance jumper bypassing ORIN_OK only. Full EC-9 closure: 4× M3 NPTH mounting
+holes H1–H4 (70 × 45 mm pattern), corner components relocated (J13/J23/J25/SW1/U34)
+with keepout-aware reroute, silkscreen closure (all references 0.65 mm, J24
+maintenance warning + per-connector function labels), netlist zero-change
+(137 components / 150 nets), DRC gate 0 new hard errors / 0 unconnected. Fab
+package (Gerbers, drills incl. NPTH, BOM, POS, assembly, stackup, renders) under
+`k1ep/`; release note and as-built disclosures in `k1ep/RELEASE_NOTE.md` and
+`k1ep/AS_BUILT_NOTES.md`.*
 
 Open-source hardware — KiCad design files for the **K1 Master Gate Card**,
 the master-side converter card in the IOCONVERT V2.0 1-Master-to-4-Worker
@@ -37,6 +38,31 @@ KEY (secure vault) ──Type-C──► K1 Master Gate Card ──SlimSAS──
 - **Power**: 3.3V_AUX → 5V boost (TLV61046), LDO 5V→3V3, 12V→3V3 DC-DC
 - **Management**: OOB UART passthrough, opto-isolated power button (LTV-356T)
 
+## K1EP — Power-Sequencing Derivative (fab-ready, 2026-12-03)
+
+K1EP repurposes the K1 gate as a **HOST-side power-sequencing controller** in the
+1-Master-to-4-Worker chain: the Orin (EP-mode) endpoint starts first, reports ready
+over a dedicated wire (ORIN_OK), and K1EP releases the host 24-pin main rail only
+after **button intent ∧ AUTH_OK ∧ ORIN_OK** (fail-closed; opto-isolated power-button
+drive; maintenance jumper can bypass ORIN_OK, never AUTH). The KEY SSD data path
+from K1 (USB-C → lane-swap MUX → SlimSAS to host) is retained unchanged.
+
+Board: 80 × 55 mm, 4-layer HDI (0.1 mm laser microvia + blind/buried), 1.6 mm,
+137 components / 150 nets, dual-input power (12V / 5VSB), management UART over
+USB (CP2102N), red/green status LED. Manufacturing change record: `k1ep/`
+ECN-K1EP-EC9-001 (mounting holes + relocation + silk closure, electrical topology
+unchanged).
+
+| Path | Contents |
+|---|---|
+| `k1ep/board/` | KiCad 10 PCB + project (fab-ready EC-9 board) |
+| `k1ep/gerbers/`, `k1ep/drill/` | Gerbers (F/B + In1/In2), PTH/NPTH drills (NPTH incl. 4× M3) |
+| `k1ep/bom/`, `k1ep/pos/` | BOM (per-ref) and pick-and-place |
+| `k1ep/assembly/`, `k1ep/stackup/`, `k1ep/stencil/` | Assembly drawings, stackup/impedance, stencil notes |
+| `k1ep/test/` | IPC-356 netlist + test points |
+| `k1ep/renders/` | 3D (iso/top/bottom) + 2D assembly/layer renders |
+| `k1ep/*.md` | As-built notes, outline/bracket, fab engineering confirmation, release note |
+
 ## Repository Contents
 
 | Path | Description |
@@ -57,10 +83,11 @@ KEY (secure vault) ──Type-C──► K1 Master Gate Card ──SlimSAS──
    to the symbol library table and `lib/ForgeOS.pretty/` to the footprint
    library table (global or project-level)
 
-## Status — 2026-11-22
+## Status — 2026-11-22 (K1) · 2026-12-03 (K1EP)
 
 Tapeout chain: **v1 → R2 → R2.1 → R2.2 → R2.3** (current candidate,
-2026-11-22).
+2026-11-22). K1EP derivative reached fab-ready EC-9 on 2026-12-03 (see section
+above); fabricator engineering confirmation sheet ships in `k1ep/FAB_ENGINEERING_CONFIRMATION.md`.
 
 - R2.3 board sha256 `553c63bf8573dcd1…`: U1 five-pad schematic-parity ECO
   (pads 2/3/16/23/29 → POWER_LOST_N / AUTH_OK_PULSE / KEY_DET_SENSE /

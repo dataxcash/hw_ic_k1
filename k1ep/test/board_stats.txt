@@ -1,0 +1,74 @@
+PCB statistics report
+=====================
+- Date: Thu Dec  3 05:12:38 2026
+- Project: k1ep_ec9_routed_20261203
+- Board name: k1ep_ec9_routed_20261203
+
+Board
+-----
+- Width: 80.0000 mm
+- Height: 55.0000 mm
+- Area: 4400.00 mm²
+- Front copper area: 2049.904 mm²
+- Back copper area: 733.465 mm²
+- Min track clearance: 0.1000 mm
+- Min track width: 0.0900 mm
+- Min drill diameter: 0.1000 mm
+- Board stackup thickness: 1.6000 mm
+
+- Front footprint area: 1510.135 mm²
+- Back footprint area: 150.838 mm²
+- Front component density: 34.32 %
+- Back component density: 3.43 %
+Pads
+----
+- Through hole: 40
+- SMD: 568
+- Connector: 0
+- NPTH: 12
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 708
+- Blind vias: 202
+- Buried vias: 23
+- Micro vias: 22
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |         11 |         0 |    11 |
+|SMD:          |        126 |         0 |   126 |
+|Unspecified:  |          4 |         0 |     4 |
+|Total:        |        141 |         0 |   141 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|   677 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|    71 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |        F.Cu |     In2.Cu |
+|    52 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |      In2.Cu |       B.Cu |
+|    45 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |        F.Cu |     In1.Cu |
+|    37 | Round | 0.3000 mm | 0.3000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|    30 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |      In1.Cu |     In2.Cu |
+|    19 | Round | 0.1000 mm | 0.1000 mm |    PTH |     Via |        F.Cu |     In1.Cu |
+|    16 | Round | 1.0000 mm | 1.0000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    16 | Round | 0.3000 mm | 0.3000 mm |    PTH |     Via |        F.Cu |     In1.Cu |
+|    10 | Round | 0.8000 mm | 0.8000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     5 | Round | 0.2000 mm | 0.2000 mm |    PTH |     Via |      In1.Cu |       B.Cu |
+|     4 | Round | 0.4000 mm | 0.4000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 3.2000 mm | 3.2000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 0.6600 mm | 0.6600 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 1.7000 mm | 1.7000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     4 |  Slot | 0.8000 mm | 1.3000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     3 | Round | 0.1000 mm | 0.1000 mm |    PTH |     Via |        F.Cu |     In2.Cu |
+|     2 | Round | 1.3000 mm | 1.3000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 0.5500 mm | 0.9500 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     1 |  Slot | 0.8500 mm | 0.6000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     1 | Round | 0.6000 mm | 0.6000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |

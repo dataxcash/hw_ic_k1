@@ -1,0 +1,829 @@
+{
+  "schema": "k1ep-ec9-e5-package-manifest/v1",
+  "package_id": "k1ep_ec9_fab_package_20261203",
+  "created_at": "2026-12-03T05:15:14+08:00",
+  "line": "k1ep",
+  "gate": "EC-9 E5",
+  "generated_by": "SCOUT-5",
+  "authorization": "msg-20261203-k1ep-supervisor-accept-ec9-e3（E3 ACCEPT + E5 末闸开卡）",
+  "baseline": {
+    "path": "docs/ec9/e3/routed.kicad_pcb",
+    "sha256": "a7dcd6d87be3a2b9e8a066d24c94735632295babbaf451c3f13740c356f02c49",
+    "e3_drc_gate": "docs/ec9/e3/drc-gate.json",
+    "e4_keepout_report": "docs/ec9/e4/report.json",
+    "note": "Package board is byte-identical to the E3 ACCEPT / E4 ACCEPT board; E5 did not modify routed copper."
+  },
+  "board": {
+    "filename": "k1ep_ec9_routed_20261203.kicad_pcb",
+    "sha256": "a7dcd6d87be3a2b9e8a066d24c94735632295babbaf451c3f13740c356f02c49",
+    "size_bytes": 2493040,
+    "footprints": 141,
+    "unique_refs": 137,
+    "project_model_revision": "EC9-R1",
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "outline_mm": [
+      80.0,
+      55.0
+    ],
+    "tracks": 6081,
+    "vias": 955,
+    "zones": 41,
+    "board_net_names": 109,
+    "netlist_nets": 150,
+    "netlist_components": 137,
+    "net_count_note": "150 nets are the sheet-local netlist truth; KiCad board net table flattens hierarchy to 109 physical net names, unchanged from baseline."
+  },
+  "assembly": {
+    "total_refs": 137,
+    "unique_refs": 137,
+    "process_counts": {
+      "SMT": 125,
+      "MIXED_SMD_PTH": 1,
+      "THT": 11
+    },
+    "pos_front_smd_rows": 126,
+    "pos_both_smd_rows": 126,
+    "tht_hand_solder_rows": 12,
+    "back_smt": 0,
+    "mounting_holes_in_bom": []
+  },
+  "drill": {
+    "pth_through_holes": 754,
+    "npth_holes": 12,
+    "npth_3_2_mm_m3_holes": 4,
+    "blind_holes": {
+      "F.Cu<->In1.Cu": 80,
+      "F.Cu<->In2.Cu": 74
+    },
+    "buried_holes": {
+      "B.Cu<->In1.Cu": 5,
+      "B.Cu<->In2.Cu": 52,
+      "In1.Cu<->In2.Cu": 30
+    },
+    "laser_micro_holes_0_10_mm": 22,
+    "min_drill_mm": 0.1,
+    "min_track_width_mm": 0.09,
+    "min_clearance_mm": 0.1,
+    "counting_basis": "drill/drill_report.txt layer-pair manufacturing counts; board_stats.txt KiCad via-type counts differ by counting basis for blind/buried objects."
+  },
+  "mechanical": {
+    "mounting_holes": 4,
+    "refs": [
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "footprint": "MountingHole:MountingHole_3.2mm_M3",
+    "npth_drill_mm": 3.2,
+    "positions_mm": {
+      "H1": [
+        5.0,
+        5.0
+      ],
+      "H2": [
+        75.0,
+        5.0
+      ],
+      "H3": [
+        5.0,
+        50.0
+      ],
+      "H4": [
+        75.0,
+        50.0
+      ]
+    },
+    "hole_pattern_mm": [
+      70.0,
+      45.0
+    ],
+    "bom_cpl_excluded": true,
+    "bracket": "A floating + special bracket; bracket contact position and final hole pitch pending mechanical confirmation"
+  },
+  "drc": {
+    "gate": {
+      "baseline_exempt": 3,
+      "error_total": 3,
+      "new_hard_error_count": 0,
+      "new_hard_error_types": [],
+      "schema": "rcore-drc-gate-result/v1",
+      "unconnected": 0,
+      "verdict": "PASS"
+    },
+    "e5_p7_gate": {
+      "baseline_exempt": 3,
+      "error_total": 3,
+      "new_hard_error_count": 0,
+      "new_hard_error_types": [],
+      "schema": "rcore-drc-gate-result/v1",
+      "unconnected": 0,
+      "verdict": "PASS"
+    },
+    "e4_readback_pass": true,
+    "e4_raw_gate_before": 212,
+    "e4_unconnected_before": 15,
+    "e4_raw_gate_after": 0,
+    "e4_unconnected_after": 0
+  },
+  "determinism": {
+    "dual_run_schema": "k1ep-ec9-e5-dual-run/v1",
+    "dual_run_pass": true,
+    "file_count": 27,
+    "pass_count": 27,
+    "fail_count": 0,
+    "runs": [
+      "docs/ec9/e5/v0/20261203T0522Z-ec9-e5-a",
+      "docs/ec9/e5/v0/20261203T0525Z-ec9-e5-b"
+    ]
+  },
+  "project_model": {
+    "path": "spec/k1ep_project.yaml",
+    "sha256": "f7cddb35b406e82dbd849eb12cac7c951aebfefad9f84cf59ab07912878e00e3",
+    "schema": "rcore-project-model/v1",
+    "revision": "EC9-R1",
+    "blocks": 7,
+    "cards": 23,
+    "evidence": 12,
+    "ecn_count": 1,
+    "validate_pass": true
+  },
+  "ecn": {
+    "id": "ECN-K1EP-EC9-001",
+    "path": "docs/ec9/e5/ecn/ECN-K1EP-EC9-001.yaml",
+    "sha256": "678142eb0592b987ccb2b0ab27461515a4fe6efcf386eb44ea39393717512d9a",
+    "schema": "rcore-ecn/v1",
+    "status": "applied",
+    "changes": 4,
+    "unchanged": 3,
+    "evidence_sha256": "694f3ad35c8c30e252d648f94e0e7817ec47db29d40df32c0683f9f830f0ed03"
+  },
+  "v0_pipeline": {
+    "run_a": "docs/ec9/e5/v0/20261203T0522Z-ec9-e5-a",
+    "run_b": "docs/ec9/e5/v0/20261203T0525Z-ec9-e5-b",
+    "result": "PASS",
+    "stages": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "p7_gate": {
+      "baseline_exempt": 3,
+      "error_total": 3,
+      "new_hard_error_count": 0,
+      "new_hard_error_types": [],
+      "schema": "rcore-drc-gate-result/v1",
+      "unconnected": 0,
+      "verdict": "PASS"
+    },
+    "p2_netlist_gate": {
+      "schema": "k1ep-ec9-e5-netlist-gate/v1",
+      "components": 137,
+      "nets": 150,
+      "ours": "/home/fila/jqdDev_2025/ic_hw/k1ep/docs/ec9/e5/v0/20261203T0522Z-ec9-e5-a/artifacts/p2_ours.net",
+      "ours_sha256": "7880621e92a8a49f3733a7771cd90a3572d99030de1d95e05c0567795592091f",
+      "truth": "/home/fila/jqdDev_2025/ic_hw/k1ep/pipelines/runs/20261202T022500Z-k1ep-sch-v2/artifacts/p2_ours.net",
+      "truth_sha256": "c7d5db294dc9c25c7345f71bcf2f144a3c55b139c0bc800d515ba5c64e60449d",
+      "only_rcore_count": 0,
+      "only_reference_count": 0,
+      "semantic_equal": true,
+      "pass": true
+    },
+    "negctl_design_matrix": "NAMED_SKIP: current clean binary exposes negctl replay-all; legacy design-matrix removed",
+    "negctl_replay_all": "8/8 MUTATED, dual_run_all_equal=true"
+  },
+  "fab_disclosures": [
+    "4-layer HDI + sequential lamination required; 0.10 mm laser microvia, blind and buried vias. Fab must not silently substitute through-holes or ordinary 4-layer lamination.",
+    "H1-H4 are 4x M3 NPTH mechanical holes (3.2 mm, no net); 12 NPTH total includes 8 connector/device NPTH. Do not drill or enlarge at fab/assembly.",
+    "Stackup/impedance is not encoded in the board: reuse the R24 accepted stackup or have fab supply a controlled-impedance proposal plus coupon; new fab requires impedance coupon.",
+    "Surface finish: ENIG recommended; J24 warning requests red silkscreen, all other silk white; if two-color is unavailable, print all white with a bold frame. 0.65 mm text height needs fab minimum-character capability confirmation.",
+    "BOM carries Value/Footprint only; MPN/lifecycle/RoHS/REACH are not locked. Owner/supervisor must complete purchasability review before ordering.",
+    "No SI simulation, thermal simulation, vibration or insertion-life validation in this gate; bring-up follows test/k1ep_ec9_test_points.md."
+  ],
+  "owner_release": {
+    "status": "PACKAGE_READY_OWNER_RELEASE_PENDING",
+    "ordered": false,
+    "paid": false,
+    "external_sent": false,
+    "required_before_order": [
+      "fab 4-layer HDI / sequential lamination / 0.10 mm laser microvia / blind-buried capability and quote",
+      "stackup, impedance, surface finish, solder mask color, copper weight and test coupon",
+      "4x M3 NPTH, 70x45 mm hole pattern and bracket contact position",
+      "BOM purchasability, alternates and final MPN",
+      "J24 red ink / other white ink (or all white + bold frame) and 0.65 mm text-height capability",
+      "owner single-point release for order/payment"
+    ]
+  },
+  "integrity": {
+    "hash_algorithm": "sha256",
+    "file_list_scope": "all package payload files except package_manifest.json, SHA256SUMS.txt, PACKAGE_ZIP.sha256 and the ZIP itself",
+    "sha256sums_file": "SHA256SUMS.txt",
+    "zip_sha256_file": "PACKAGE_ZIP.sha256",
+    "note": "SHA256SUMS.txt additionally covers package_manifest.json; it excludes itself, PACKAGE_ZIP.sha256 and the ZIP.",
+    "zip": {
+      "filename": "k1ep_ec9_fab_package_20261203.zip",
+      "deterministic": true,
+      "fixed_mtime": "2026-12-03T00:00:00"
+    }
+  },
+  "files": [
+    {
+      "path": "AS_BUILT_NOTES.md",
+      "sha256": "9fbfb0ef44e9ec328f0adc4a1cf1ecb31cdba8df7f1237643022082316e12ba2",
+      "bytes": 2750
+    },
+    {
+      "path": "BOM_MPN_NOTES.md",
+      "sha256": "f976389ac24e2c770f8857803bb98ad44b04feef35461b4e0c79ce71f59b2e13",
+      "bytes": 1532
+    },
+    {
+      "path": "FAB_ENGINEERING_CONFIRMATION.md",
+      "sha256": "d4cfbea140704b8c4f159d6c14ac947969b51a10669fdd892791248fbc72ac74",
+      "bytes": 3469
+    },
+    {
+      "path": "OUTLINE_AND_BRACKET.md",
+      "sha256": "c08477b62b149d97581407d9b8e248103789dde16873308a250a4046487b0f43",
+      "bytes": 1819
+    },
+    {
+      "path": "PACKAGE_README.md",
+      "sha256": "94eb0aaf0dd7438df64edfe33f8e2bab57e76210d67fd0945f6dd59fc845cf28",
+      "bytes": 4583
+    },
+    {
+      "path": "RELEASE_NOTE.md",
+      "sha256": "876b0c56f1b8ba70e0e809726102f9b991c153258b3c7c719644b761b30ad9c8",
+      "bytes": 1040
+    },
+    {
+      "path": "STACKUP_IMPEDANCE_FINISH.md",
+      "sha256": "2136f1d5ede8018be9a1d0ef50d1fd59da62eb28dc351efa06ad81ba9535781a",
+      "bytes": 2153
+    },
+    {
+      "path": "assembly/assembly_bottom.log",
+      "sha256": "0af23a4e63072cd0eb226199167f0c7fd288f04beaaca4594383ff1d6caae748",
+      "bytes": 82
+    },
+    {
+      "path": "assembly/assembly_bottom_svg.log",
+      "sha256": "aa23f479f37c390780ce1eb1d1e196c3622339d1c9c7427b7b407e7663ffc49b",
+      "bytes": 82
+    },
+    {
+      "path": "assembly/assembly_top.log",
+      "sha256": "1fbd351237899d41a3dd1ae6d55016bfc5da6978dce031716e11862f70c67fa5",
+      "bytes": 79
+    },
+    {
+      "path": "assembly/assembly_top_autoscale.log",
+      "sha256": "d3be6f0994e20a66ea9bb958a494adeee32d9d1421b8007e6beb350336077321",
+      "bytes": 89
+    },
+    {
+      "path": "assembly/assembly_top_svg.log",
+      "sha256": "030a510619b3867c49e84a77343a0699364ec265f77a3d2e0adfe7e4ea131e45",
+      "bytes": 79
+    },
+    {
+      "path": "assembly/bottom_layers.log",
+      "sha256": "96dfa249e5d0ac104284666e928fd239f38f32a5c4fd2c4bcf15d6c1e7bf46c5",
+      "bytes": 80
+    },
+    {
+      "path": "assembly/bottom_layers_svg.log",
+      "sha256": "04fee40f5d4f94c3a603c638e727be0fc3fcf08a7f19def81fef7bd9f8e351be",
+      "bytes": 80
+    },
+    {
+      "path": "assembly/k1ep_ec9_assembly_bottom.pdf",
+      "sha256": "fbcdabf4b988d6795d1f8aedcb0724b351e995be0ada9505d2e55db807de129e",
+      "bytes": 100835
+    },
+    {
+      "path": "assembly/k1ep_ec9_assembly_bottom.svg",
+      "sha256": "9af7c98fc1875081a3672b40f29d0a9449f21ca440edbf6a99f69bf9f628304a",
+      "bytes": 4129
+    },
+    {
+      "path": "assembly/k1ep_ec9_assembly_top.pdf",
+      "sha256": "b61e9f4720bd43562ff46afd5d60469ea34e69f662569a27fdcee553c9cff834",
+      "bytes": 206170
+    },
+    {
+      "path": "assembly/k1ep_ec9_assembly_top.svg",
+      "sha256": "5821c1c1f95a4cf951e770cdaaf75854e4f64d0ec4a3b831f930c1774b1acdd7",
+      "bytes": 1078504
+    },
+    {
+      "path": "assembly/k1ep_ec9_assembly_top_autoscale.pdf",
+      "sha256": "cbf7f1fa9e1dcdd51a562308b205090839e186b9f8de5b17a32caf59505a3f5c",
+      "bytes": 183930
+    },
+    {
+      "path": "assembly/k1ep_ec9_bottom_layers.pdf",
+      "sha256": "ee3539cd90e2de37c439068c9c824e3e50e23fbb6476d69a885b6e4063d1fa18",
+      "bytes": 234992
+    },
+    {
+      "path": "assembly/k1ep_ec9_bottom_layers.svg",
+      "sha256": "7d00466bb708e45ecc9b8d65c701cee5340851ccff23b395dbde1a0342a3b141",
+      "bytes": 300291
+    },
+    {
+      "path": "assembly/k1ep_ec9_top_layers.pdf",
+      "sha256": "8d0b4b7e2fabf818310da853f9d983bee0e5d71f288e4a5d52fdefc375a9d49b",
+      "bytes": 466195
+    },
+    {
+      "path": "assembly/k1ep_ec9_top_layers.svg",
+      "sha256": "bc26a71a2e2c8f603d6bf96711d71d314d139d4c1e204f86da1d074f9efa9aba",
+      "bytes": 1210267
+    },
+    {
+      "path": "assembly/top_layers.log",
+      "sha256": "32dbe3d97dcf9e77176416719f1f7afb0a2e390c3f37c1e1e195ec2b30f0a23a",
+      "bytes": 77
+    },
+    {
+      "path": "assembly/top_layers_svg.log",
+      "sha256": "4eee8681027ef5d6880ae7d1ea644d37a38aebbb453cfcd78d8932592b36cc74",
+      "bytes": 77
+    },
+    {
+      "path": "board/k1ep_ec9_routed_20261203.kicad_pcb",
+      "sha256": "a7dcd6d87be3a2b9e8a066d24c94735632295babbaf451c3f13740c356f02c49",
+      "bytes": 2493040
+    },
+    {
+      "path": "board/k1ep_ec9_routed_20261203.kicad_prl",
+      "sha256": "0ff0211081ef329a7b81b28ab259ca30d5049b479b5ca38b2acf03c5b183b263",
+      "bytes": 2293
+    },
+    {
+      "path": "board/k1ep_ec9_routed_20261203.kicad_pro",
+      "sha256": "e3fc72d2f203cf989b4bb51c0f93c7dc09ad0ccd669ed18fd41a3f104230499a",
+      "bytes": 11483
+    },
+    {
+      "path": "bom/k1ep_ec9_BOM_assembly.csv",
+      "sha256": "ad7bf82ac6a7e3c209c6aaad4d1a081aabbe05eebf9fb00a3fc4e18488e7172f",
+      "bytes": 9378
+    },
+    {
+      "path": "bom/k1ep_ec9_BOM_grouped.csv",
+      "sha256": "7e88c68df8807c4ebe21272dd5435a05b5e682f07e5165ed07d0e3ea16c56a38",
+      "bytes": 3462
+    },
+    {
+      "path": "bom/k1ep_ec9_BOM_per_ref.csv",
+      "sha256": "1a142288c6dd1fe39c86014256079f82454483c4d5df2e84fb730b026a78d9f6",
+      "bytes": 9378
+    },
+    {
+      "path": "bom/k1ep_ec9_BOM_refset.csv",
+      "sha256": "18b6ff7ebd80dc3648bd472b489320c18310c75ef07a7eb393613a5a5082bc19",
+      "bytes": 4788
+    },
+    {
+      "path": "bom/k1ep_ec9_BOM_summary.json",
+      "sha256": "fabe267231d0921a45b803d21e8b409fa7aa867f3c1534ad83ff2e092c4fa214",
+      "bytes": 543
+    },
+    {
+      "path": "drill/drill_export.log",
+      "sha256": "5c60be1866dcb873a5560ece8b0be46ad2cbf184c0fd63733ad22eeb8b44a00d",
+      "bytes": 1215
+    },
+    {
+      "path": "drill/drill_report.txt",
+      "sha256": "8f1f7e348d11dbded29bc8dab9852aa865371c3c680de5f8003163734b17d9bb",
+      "bytes": 2598
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-NPTH-drl_map.pdf",
+      "sha256": "cd4d1ef97237f54320e6e6979489ea82bfdf9f05e7f8614fe609d2a8f3a0774f",
+      "bytes": 14074
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-NPTH.drl",
+      "sha256": "fc7da387d62fb119d46e916a6b3ca06b1ffaaf4477cc505088ff8bc769da2dfc",
+      "bytes": 703
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-PTH-drl_map.pdf",
+      "sha256": "64559590fe58804570f19b14cef7831416540214b69d8773aef1456425dcf52c",
+      "bytes": 38307
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-PTH.drl",
+      "sha256": "0303cbfaf42847c166b7e2cf0e2d667927816900530f6dfe4be5f0a62caf511b",
+      "bytes": 10506
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-back-in1-drl_map.pdf",
+      "sha256": "75e41e1254ae39390c2f24676113b036f70cdc08eb071029f1e0a7be118a4ae0",
+      "bytes": 11059
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-back-in1.drl",
+      "sha256": "2aaf80602965e1fa8a0f50af87a5bc9d71edbbb24a927dfdf36586d0ace7d25a",
+      "bytes": 379
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-back-in2-drl_map.pdf",
+      "sha256": "fac75fd5f1b28dd218f1846e835c1439b401e13a22c74631c053c09975650416",
+      "bytes": 12661
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-back-in2.drl",
+      "sha256": "2a53346f4f7bdea71890b7b84a87d4dce6d8224b2bef4715616afbef8b1bf40a",
+      "bytes": 973
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-front-in1-drl_map.pdf",
+      "sha256": "42d584be34aaee6f3188fe7b87cf6547a8de8e3f244ab1a1d0bb14cf405b268b",
+      "bytes": 17029
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-front-in1.drl",
+      "sha256": "5b56db9829852431bed985c866d643ba5bd042746714c8be472792cffa66a488",
+      "bytes": 1507
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-front-in2-drl_map.pdf",
+      "sha256": "a9f7a85a11bf77fe20c44ed5a0f2a60e65ea1ee46a2a84a19f63b093c20a1cc7",
+      "bytes": 15861
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-front-in2.drl",
+      "sha256": "a8445f2f5ed955a39d73e7055fd488499eaf636ed1b0d96ec25f5536ab0ffc10",
+      "bytes": 1321
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-in1-in2-drl_map.pdf",
+      "sha256": "3003f1c5fefa0134e0fca9fc63fab7b3f81515f388ea67a001eb45fa5104d8b9",
+      "bytes": 11954
+    },
+    {
+      "path": "drill/k1ep_ec9_routed_20261203-in1-in2.drl",
+      "sha256": "0fa4d8c2720d11471a0272e79134fda1e4203bb1acb537b39139a06fcbb2da36",
+      "bytes": 695
+    },
+    {
+      "path": "evidence/ECN-K1EP-EC9-001.yaml",
+      "sha256": "678142eb0592b987ccb2b0ab27461515a4fe6efcf386eb44ea39393717512d9a",
+      "bytes": 5236
+    },
+    {
+      "path": "evidence/drc-gate.json",
+      "sha256": "165b94e497dc9fbfc99d9e8c0b9fac2c57f721848b1d066eaac9added011aa37",
+      "bytes": 186
+    },
+    {
+      "path": "evidence/e3-BIN_SHA.txt",
+      "sha256": "a37c655203ae04521bd18fd5789f4c82ebb9d42661eef5c845ee08a2e780a835",
+      "bytes": 453
+    },
+    {
+      "path": "evidence/e3-dual-run.json",
+      "sha256": "f56f63114d8f2994ed5ddbed8ae1680ca06fdbddcf382ba6bf9ad6d04ac8f97c",
+      "bytes": 1133
+    },
+    {
+      "path": "evidence/e3-silk-report.json",
+      "sha256": "e3fee7abdd42e06e3bf76b09b2709147b208ebaeece168a22e6c8677bf369cc4",
+      "bytes": 17872
+    },
+    {
+      "path": "evidence/e4-keepout-report.json",
+      "sha256": "d7e5beae34a5ba14f80835dc5630f0fe7a5878da9e5525ef74f62162ead224a2",
+      "bytes": 54415
+    },
+    {
+      "path": "evidence/e5-p2-netlist-gate.json",
+      "sha256": "f33eec47b1eb7852337df28a8780c6a87c2de7d3d23d9423c3f89a222a742f7a",
+      "bytes": 571
+    },
+    {
+      "path": "evidence/e5-p7-drc-gate.json",
+      "sha256": "165b94e497dc9fbfc99d9e8c0b9fac2c57f721848b1d066eaac9added011aa37",
+      "bytes": 186
+    },
+    {
+      "path": "evidence/e5-v0-dual-run.json",
+      "sha256": "79903258b079e8da8813ab31ba45661e6c9dc12357d3ce69c913b89bdaca2641",
+      "bytes": 8690
+    },
+    {
+      "path": "evidence/ec9-change-evidence.json",
+      "sha256": "694f3ad35c8c30e252d648f94e0e7817ec47db29d40df32c0683f9f830f0ed03",
+      "bytes": 2143
+    },
+    {
+      "path": "evidence/ecn-apply-report.json",
+      "sha256": "957495cd1dbd740217b80efc13ee3e732e307004eed8fd6ec3bef3b5c30954fc",
+      "bytes": 1502
+    },
+    {
+      "path": "evidence/pcbnew-readback.json",
+      "sha256": "4f0d3bba62729ba261de7c47938f578f3bd7cf2d727f94f4a3948001d121bb37",
+      "bytes": 6098
+    },
+    {
+      "path": "evidence/silk-check.json",
+      "sha256": "91eea632ddd9cc8a520b08e5c6936d4b9a777bd0e287dd973d8cae60eb3cef4a",
+      "bytes": 36833
+    },
+    {
+      "path": "evidence/silk-delta.json",
+      "sha256": "805b45c2f3f3e56418ee2a678cb4baa6aff5e7c0b161d7d544dd657d1dad3c11",
+      "bytes": 3751
+    },
+    {
+      "path": "evidence/text_height-ledger.json",
+      "sha256": "a40a90c555cec6935f757c01ccaf09ab5a8b63b7e86719d057227536bbf0aa7e",
+      "bytes": 42978
+    },
+    {
+      "path": "gerbers/gerber_export.log",
+      "sha256": "01b7752dec102b3e32c358c4bf093a3cb1dce579d42668b05bb53bbddaf0fbe6",
+      "bytes": 1075
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-B_Cu.gbl",
+      "sha256": "905144e6016d42c22ff481ba8edad8da89a4e745d784ef31c33b6f6e6b7bce44",
+      "bytes": 169066
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-B_Fab.gbr",
+      "sha256": "dbb84e1170e4cc651b812583e16ece484292c267516548fa976d61c779f033bb",
+      "bytes": 451
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-B_Mask.gbs",
+      "sha256": "e27305a5c60c8f0b9af45423d3fa3cd1f8e3e25da3fb20fcbfac7f4bbca4d273",
+      "bytes": 3171
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-B_Paste.gbp",
+      "sha256": "12214bd34523e676ab15f4d1746a82bb516cee4d6849092c22813539b67793f1",
+      "bytes": 469
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-B_Silkscreen.gbo",
+      "sha256": "e5f2c17d2b04e1c29643d290d7b646cf46f4a66e234d1085486776ee8e5fa68b",
+      "bytes": 470
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-Edge_Cuts.gm1",
+      "sha256": "336d77694763d7adda94a5140991dd84f7c04bad1a38595e65507a08ec5d5788",
+      "bytes": 574
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-F_Cu.gtl",
+      "sha256": "2e37b6cc3b13cf18a8a9c0bcbd119b9eda5adb312c30ba9d7a7d7b87edebddef",
+      "bytes": 400883
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-F_Fab.gbr",
+      "sha256": "2f153b6d7d0097b5d32fddc5c69ccaf1f964b526b80e39e90515ae14a5123c7c",
+      "bytes": 634276
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-F_Mask.gts",
+      "sha256": "f1c1a73a64351857dda1d41b83b9ac0d33c14d0fe63e63eafbd0bbd5331b63de",
+      "bytes": 22269
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-F_Paste.gtp",
+      "sha256": "898e6f9fbe73ee4d3f6957c4a361e4bd2572fc6d78e71d699772faccb0ce247d",
+      "bytes": 20935
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-F_Silkscreen.gto",
+      "sha256": "262e865b2a5f75ce32debc172495a75fe696e8aa306356d87d820e370e2bfec7",
+      "bytes": 300175
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-In1_Cu.g1",
+      "sha256": "ce9bc6fdc6cb5070380f59e895fdc7cda92fa3dc16d82feb037fb538a047be71",
+      "bytes": 635474
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-In2_Cu.g2",
+      "sha256": "1c7f468bc65324450e392d28d6405a3c7172212b891b66650871f9733f590adc",
+      "bytes": 187557
+    },
+    {
+      "path": "gerbers/k1ep_ec9_routed_20261203-job.gbrjob",
+      "sha256": "37368c9140ff3096b1bb669479965fbde3f486b938d305c605ad0bd73d5ff9e6",
+      "bytes": 4152
+    },
+    {
+      "path": "pos/k1ep_ec9_THT_hand_solder.csv",
+      "sha256": "3b21abd342b8c1f57252c3840e6a45db4e5f98f4173ecab35c996bb1d06d2784",
+      "bytes": 728
+    },
+    {
+      "path": "pos/k1ep_ec9_pos_back.csv",
+      "sha256": "7565b037b9375e5a5070ba77a93488768c56409db7c519ace55cc83bb2f74819",
+      "bytes": 35
+    },
+    {
+      "path": "pos/k1ep_ec9_pos_back_smd.csv",
+      "sha256": "7565b037b9375e5a5070ba77a93488768c56409db7c519ace55cc83bb2f74819",
+      "bytes": 35
+    },
+    {
+      "path": "pos/k1ep_ec9_pos_both.csv",
+      "sha256": "71922ecc88cf312939863eb89c26e77581f742123e61ca409d751c8aeb66085e",
+      "bytes": 9560
+    },
+    {
+      "path": "pos/k1ep_ec9_pos_both_smd.csv",
+      "sha256": "b39324166afbec96d3f705b550a0c81542abffd6ce4cda273b1d225d52df1539",
+      "bytes": 8656
+    },
+    {
+      "path": "pos/k1ep_ec9_pos_front.csv",
+      "sha256": "71922ecc88cf312939863eb89c26e77581f742123e61ca409d751c8aeb66085e",
+      "bytes": 9560
+    },
+    {
+      "path": "pos/k1ep_ec9_pos_front_smd.csv",
+      "sha256": "b39324166afbec96d3f705b550a0c81542abffd6ce4cda273b1d225d52df1539",
+      "bytes": 8656
+    },
+    {
+      "path": "pos/pos_back.log",
+      "sha256": "fee6eb5c74a26ff8340917b0f7cc0dc4fd9b775c51b072b5976021227a02f924",
+      "bytes": 76
+    },
+    {
+      "path": "pos/pos_back_smd.log",
+      "sha256": "2ccaf1337d8d654309e13c98cce3b60c1b8177bc6dc472d90a9cb27d6bdbaad3",
+      "bytes": 80
+    },
+    {
+      "path": "pos/pos_both.log",
+      "sha256": "c761f5384eb83ca7d8769c17e19781fcc2f2d7015adba85efee6c517f3e56936",
+      "bytes": 76
+    },
+    {
+      "path": "pos/pos_both_smd.log",
+      "sha256": "3a6065025c7684e74c0cc38332e35847dff6bde3521178c0e3074de607e1d92a",
+      "bytes": 80
+    },
+    {
+      "path": "pos/pos_front.log",
+      "sha256": "cf5a9dcff15c7e0eb8e4d777ecd4485fba6f72380ba806829c23808582977efa",
+      "bytes": 77
+    },
+    {
+      "path": "pos/pos_front_smd.log",
+      "sha256": "0b84a44021b7a39b335e45f87ba1ab8848f60f853d80384ea58dfeea9fc5e9b0",
+      "bytes": 81
+    },
+    {
+      "path": "renders/2d/assembly_bottom_pdftoppm.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "renders/2d/assembly_top_pdftoppm.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "renders/2d/bottom_layers_pdftoppm.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "renders/2d/k1ep_ec9_assembly_bottom.png",
+      "sha256": "1060a77c7ed12f151998f194ae8420db0fff7f1f6e49c0633c6bc8400c1135a8",
+      "bytes": 52359
+    },
+    {
+      "path": "renders/2d/k1ep_ec9_assembly_top.png",
+      "sha256": "55ebabd55f974bfae03ee9e61c9c7f718edd65520bc269d9b41a81e8a07b50b2",
+      "bytes": 329554
+    },
+    {
+      "path": "renders/2d/k1ep_ec9_assembly_top_autoscale.png",
+      "sha256": "ea7eb4a34b23ccc64e958eaebfcb9603ceb16e0518142ab79a89697c68c9fbda",
+      "bytes": 314839
+    },
+    {
+      "path": "renders/2d/k1ep_ec9_bottom_layers.png",
+      "sha256": "939e1d93c2f1d490b674940cfef00ebb5d0515382bfe3198fe26669d2895b50f",
+      "bytes": 230881
+    },
+    {
+      "path": "renders/2d/k1ep_ec9_top_layers.png",
+      "sha256": "2e516ede45c7ea70496eca063784790c14f6a4714d08ba4b1d388d7becca0c6d",
+      "bytes": 321722
+    },
+    {
+      "path": "renders/2d/top_layers_pdftoppm.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "renders/3d/k1ep_ec9_3d_bottom.png",
+      "sha256": "a4b6a855f5bbace7a184e86dc922837c3eb9dbf1e0b58beee9b9d8efd058c381",
+      "bytes": 939853
+    },
+    {
+      "path": "renders/3d/k1ep_ec9_3d_iso.png",
+      "sha256": "5c9959b37c654e08b8d86bf9eccdc0376bb64340be47695b20e3971b333da208",
+      "bytes": 1352584
+    },
+    {
+      "path": "renders/3d/k1ep_ec9_3d_top.png",
+      "sha256": "e9e1694ddd208c769b33a851f4dde9a87e874292990ce2ba29eabd4c9f996ea7",
+      "bytes": 1220759
+    },
+    {
+      "path": "renders/3d/render_bottom.log",
+      "sha256": "22fa4c2cd05b46a5c573ff5758a92bf5e21b7091e3193787745481c79a718fdd",
+      "bytes": 1976
+    },
+    {
+      "path": "renders/3d/render_iso.log",
+      "sha256": "901d4ce0e8c263c8f91deac80c1cca4ac957c7c3c7a8ad94552d13964d81897e",
+      "bytes": 1976
+    },
+    {
+      "path": "renders/3d/render_top.log",
+      "sha256": "58891f137a11c4a25302e23566604197f5000a9f6bdd7cf78d4a379b96f3e10b",
+      "bytes": 1992
+    },
+    {
+      "path": "stackup/README.md",
+      "sha256": "fd70b0ffe386ca1ed438eeb9becd7071203a193703b7ea3c595fd3ea9ada2162",
+      "bytes": 618
+    },
+    {
+      "path": "stackup/STACKUP_IMPEDANCE_FINISH.md",
+      "sha256": "2136f1d5ede8018be9a1d0ef50d1fd59da62eb28dc351efa06ad81ba9535781a",
+      "bytes": 2153
+    },
+    {
+      "path": "stencil/STENCIL_README.md",
+      "sha256": "fa38472d8516e68a86925559909ba9e8e6a8b97199e2b5e463ab50b107d6f9d2",
+      "bytes": 481
+    },
+    {
+      "path": "stencil/k1ep_ec9_B_Paste_stencil.gbr",
+      "sha256": "12214bd34523e676ab15f4d1746a82bb516cee4d6849092c22813539b67793f1",
+      "bytes": 469
+    },
+    {
+      "path": "stencil/k1ep_ec9_F_Paste_stencil.gbr",
+      "sha256": "898e6f9fbe73ee4d3f6957c4a361e4bd2572fc6d78e71d699772faccb0ce247d",
+      "bytes": 20935
+    },
+    {
+      "path": "test/board_stats.txt",
+      "sha256": "40807234c3554bc312e9b4ecad78bc47ca8d4b44fe365e6f65dd059bd80a2bc5",
+      "bytes": 3125
+    },
+    {
+      "path": "test/board_stats_export.log",
+      "sha256": "99f898cd73cbe99e406b4362deae4aeb172c39aa3dd757ffdc29ed587ab8f239",
+      "bytes": 74
+    },
+    {
+      "path": "test/ipc356_export.log",
+      "sha256": "953c01d0a9053560e7b3e678093204c3e8498b6baae5698766180843079e6cc1",
+      "bytes": 36
+    },
+    {
+      "path": "test/k1ep_ec9.ipc356",
+      "sha256": "81b6870ac9989b47152dc14f133c9ace6713e6b5f9e210fc6133b4033c1cc702",
+      "bytes": 114747
+    },
+    {
+      "path": "test/k1ep_ec9_test_points.csv",
+      "sha256": "08a567ea0d9cb5a10475dd259dcb4814228e37c3e4b52b4e55cb6d24324c3f2c",
+      "bytes": 2568
+    },
+    {
+      "path": "test/k1ep_ec9_test_points.md",
+      "sha256": "00a8cd03bcd15ae718d163ad8004d8291af3bdd0338126d03218b7b1b3f58cec",
+      "bytes": 3020
+    }
+  ],
+  "file_count": 118,
+  "total_bytes": 13996056
+}

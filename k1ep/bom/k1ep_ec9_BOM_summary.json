@@ -1,0 +1,23 @@
+{
+  "schema": "k1ep-ec9-e5-bom-summary/v1",
+  "source": "docs/ec9/e3/k1ep_ec9_e3_BOM_per_ref.csv",
+  "source_sha256": "1a142288c6dd1fe39c86014256079f82454483c4d5df2e84fb730b026a78d9f6",
+  "refs": 137,
+  "unique_refs": 137,
+  "process_counts": {
+    "SMT": 125,
+    "MIXED_SMD_PTH": 1,
+    "THT": 11
+  },
+  "mounting_holes_in_bom": [],
+  "values": {
+    "J13": "SWD",
+    "J15": "KEY_USB2→HOST",
+    "J20": "ORIN_OK_IN",
+    "J23": "EXT_BTN",
+    "J24": "MAINT_JP",
+    "J25": "MGMT_USB",
+    "J6": "PWR_BTN→MB",
+    "J9": "DBG_UART"
+  }
+}

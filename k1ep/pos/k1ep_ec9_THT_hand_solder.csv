@@ -1,0 +1,13 @@
+Ref,Value,Footprint,Process,Layer,Qty
+J1,USB Type-C JAE DX07S024WJ1R350,USB_C_Receptacle_JAE_DX07S024WJ1R350,MIXED_SMD_PTH,F.Cu,1
+J10,JST VH B2P-VH,JST_VH_B2P-VH_1x02_P3.96mm_Vertical,THT,F.Cu,1
+J13,SWD,PinHeader_1x04,THT,F.Cu,1
+J15,KEY_USB2→HOST,PinHeader_1x04_P1.25mm_Vertical,THT,F.Cu,1
+J16,JST_VH_B2P-VH,JST_VH_B2P-VH_1x02_P3.96mm_Vertical,THT,F.Cu,1
+J20,ORIN_OK_IN,PinHeader_1x03_P2.54mm_Vertical,THT,F.Cu,1
+J23,EXT_BTN,PinHeader_1x02_P2.54mm_Vertical,THT,F.Cu,1
+J24,MAINT_JP,PinHeader_1x03_P2.54mm_Vertical,THT,F.Cu,1
+J25,MGMT_USB,PinHeader_1x04_P2.54mm_Vertical,THT,F.Cu,1
+J6,PWR_BTN→MB,PinHeader_1x02,THT,F.Cu,1
+J9,DBG_UART,PinHeader_1x04,THT,F.Cu,1
+SW1,B3F-1000,SW_TH_Tactile_Omron_B3F-100x,THT,F.Cu,1
